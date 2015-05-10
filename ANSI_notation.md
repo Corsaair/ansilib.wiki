@@ -37,4 +37,3 @@ The ANSI notation is a bit like the markdown of the ANSI strings.
 | 5         | `backgrounds.magenta`  |
 | 6         | `backgrounds.cyan`     |
 | 7         | `backgrounds.white`    |
-|-----------|------------------------|
