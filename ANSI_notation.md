@@ -1,5 +1,27 @@
 The ANSI notation is a bit like the markdown of the ANSI strings.
 
+ANSI colors are nice but they come with some problems
+* it depends on a library, without it your AS3 code will break.
+* it is daunting, not practical and repetitive to use `colorize()` in the middle of your regular strings.
+* it will not work under Windows.
+
+To remedy all those little problems we came with an "ANSI notation"
+which look like that `"Hello World「Y!* 」"`;
+
+The idea is to allow you to implement a `toANSIString()` method to your classes
+without having a hard dependency on the **ansilib**.
+
+It works like that, with `"Hello World「Y!* 」"`,
+is a notation that basically says `"(regular string)「ANSI code」"`,
+or apply this "sequence of ANSI code" to the preceding "string sequence".
+
+The ANSI code sequences are contained within `「` and `」`,
+and inside those separators, one character is equivalent to an ANSI escape code:
+`k` for `colors.black`, `!` for `controls.bold`, etc.
+
+Here the mapping of those characters
+------------------------------------
+
 | character | ANSI escape code       |
 |-----------|------------------------|
 | 「        | begin separator        |
