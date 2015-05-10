@@ -107,4 +107,5 @@ trace( new AnsiString( message ) );
 ```
 
 will gives the following output
+
 ![](https://github.com/Corsaair/ansilib/blob/master/img/examples.png)
