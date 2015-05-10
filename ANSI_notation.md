@@ -10,7 +10,7 @@ The ANSI notation is a bit like the markdown of the ANSI strings.
 | *         | `controls.flash`       |
 | i         | `controls.invert`      |
 | ?         | `controls.conceal`     |
-|-----------|------------------------|
+|           |                        |
 | k         | `colors.black`         |
 | r         | `colors.red`           |
 | g         | `colors.green`         |
@@ -19,7 +19,7 @@ The ANSI notation is a bit like the markdown of the ANSI strings.
 | m         | `colors.magenta`       |
 | c         | `colors.cyan`          |
 | w         | `colors.white`         |
-|-----------|------------------------|
+|           |                        |
 | K         | `colors.brightBlack`   |
 | R         | `colors.brightRed`     |
 | G         | `colors.brightGreen`   |
@@ -28,7 +28,7 @@ The ANSI notation is a bit like the markdown of the ANSI strings.
 | M         | `colors.brightMagenta` |
 | C         | `colors.brightCyan`    |
 | W         | `colors.brightWhite`   |
-|-----------|------------------------|
+|           |                        |
 | 0         | `backgrounds.black`    |
 | 1         | `backgrounds.red`      |
 | 2         | `backgrounds.green`    |
