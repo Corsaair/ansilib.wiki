@@ -10,6 +10,7 @@ The ANSI notation is a bit like the markdown of the ANSI strings.
 | *         | `controls.flash`       |
 | i         | `controls.invert`      |
 | ?         | `controls.conceal`     |
+| " "       | `ignoreSpace = false`  |
 |           |                        |
 | k         | `colors.black`         |
 | r         | `colors.red`           |
